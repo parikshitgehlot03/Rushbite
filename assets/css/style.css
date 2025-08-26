@@ -1,0 +1,1071 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+}
+
+:root {
+    /* font family */
+
+    --Quicksand: "Quicksand", sans-serif;
+    --Inter: "Inter", sans-serif;
+    --Robotoflex: "Roboto Flex", sans-serif;
+    --Dmsans: "DM Sans", sans-serif;
+
+    /* universal text size */
+    --12px: 12px;
+    --14px: 14px;
+    --15px: 15px;
+    --16px: 16px;
+    --17px: 17px;
+    --18px: 18px;
+    --20px: 20px;
+    --24px: 24px;
+    --40px: 40px;
+    --70px: 70px;
+
+    /* navbar text color */
+    --navcolor: #342B2B;
+    --navcolor1: #FFFFFF;
+
+    /* background color */
+    --bgprimary: #F1C93B;
+
+    /* universal text color */
+    --primary: #342B2B;
+    --primary1: #000000;
+    --secondary: #F1C93B;
+    --secondary1: #FFFFFF;
+    --third: #514343;
+    --fourth: #1A5D1A;
+    --fifth: #171A1F;
+    --sixth: #565E6C;
+    --seventh: #1A1A1A;
+    --eight: #837575;
+
+    /* opacity brur color */
+    --brurcolor1: #51434375;
+    --brurcolor2: #F17D3B0A;
+    --brurcolor3: #F1C93B4F;
+    --brurcolor4: #00000047;
+
+    /* display */
+    --display-flex: flex;
+    --display-none: none;
+    --flex-direction-column: column;
+    --flex-direction-row: row;
+    --align-items-center: center;
+    --justify-content-center: center;
+    --justify-content-space-around: space-around;
+    --justify-content-space-between: space-between;
+    --justify-content-space-evenly: space-evenly;
+    --justify-content-left: left;
+    --justify-content-right: right;
+
+
+    /* text */
+    --text-align-center: center;
+    --text-transform-capitalize: capitalize;
+    --text-decoration-none: none;
+
+    /* list */
+    --list-style: none;
+}
+
+/* style css classes */
+
+/* font family style css classes */
+.Quicksand {
+    font-family: var(--Quicksand);
+}
+
+.Inter {
+    font-family: var(--Inter);
+}
+
+.Robotoflex {
+    font-family: var(--Robotoflex);
+}
+
+.Dmsans {
+    font-family: var(--Dmsans);
+}
+
+/* font size style css classes */
+.fs12 {
+    font-size: var(--12px);
+}
+
+.fs14 {
+    font-size: var(--14px);
+}
+
+.fs15 {
+    font-size: var(--15px);
+}
+
+.fs16 {
+    font-size: var(--16px);
+}
+
+.fs17 {
+    font-size: var(--17px);
+}
+
+.fs18 {
+    font-size: var(--18px);
+}
+
+.fs20 {
+    font-size: var(--20px);
+}
+
+.fs24 {
+    font-size: var(--24px);
+}
+
+
+.fs40 {
+    font-size: var(--40px);
+}
+
+.fs70 {
+    font-size: var(--70px);
+}
+
+
+/* navbar text color style class */
+
+.navcolor {
+    color: var(--navcolor);
+}
+
+.navcolor1 {
+    color: var(--navcolor1);
+}
+
+/* universal text style css classes */
+
+.primary {
+    color: var(--primary);
+}
+
+.primary1 {
+    color: var(--primary1);
+}
+
+.secondary {
+    color: var(--secondary);
+}
+
+.secondary1 {
+    color: var(--secondary1);
+}
+
+.third {
+    color: var(--third);
+}
+
+.fourth {
+    color: var(--fourth);
+}
+
+.fifth {
+    color: var(--fifth);
+}
+
+.sixth {
+    color: var(--sixth);
+}
+
+.seventh {
+    color: var(--seventh);
+}
+
+.eight {
+    color: var(--eight);
+}
+
+/* style css classes opacity background color */
+
+.bgprimary {
+    background-color: var(--bgprimary);
+}
+
+/* style css classes opacity brur color */
+
+.brurcolor1 {
+    color: var(--brurcolor1);
+}
+
+.brurcolor2 {
+    color: var(--brurcolor2);
+}
+
+.brurcolor3 {
+    color: var(--brurcolor3);
+}
+
+.brurcolor4 {
+    color: var(--brurcolor4);
+}
+
+/* style css classes display */
+
+.display-flex {
+    display: var(--display-flex);
+}
+
+.display-none {
+    display: var(--display-none);
+}
+
+.flex-direction-column {
+    flex-direction: var(--flex-direction-column);
+}
+
+.flex-direction-row {
+    flex-direction: var(--flex-direction-row);
+}
+
+.align-item-center {
+    align-items: var(--align-items-center);
+}
+
+.justify-content-center {
+    justify-content: var(--justify-content-center);
+}
+
+.justify-content-space-around {
+    justify-content: var(--justify-content-space-around);
+}
+
+.justify-content-space-between {
+    justify-content: var(--justify-content-space-between);
+}
+
+.justify-content-space-evenly {
+    justify-content: var(--justify-content-space-evenly);
+}
+
+.justify-content-left {
+    justify-content: var(--justify-content-left);
+}
+
+.justify-content-right {
+    justify-content: var(--justify-content-right);
+}
+
+/* style css classes text */
+
+.text-align-center {
+    text-align: var(--text-align-center);
+}
+
+.text-transform-capitalize {
+    text-transform: var(--text-transform-capitalize);
+}
+
+.text-decoration-none {
+    text-decoration: var(--text-decoration-none);
+}
+
+
+/* style css classes list style */
+
+.list-style-none {
+    list-style: var(--list-style);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* //////////////main css start with main coding////////////// */
+.nav {
+    width: 100%;
+}
+
+.nav .navbg {
+    width: 100%;
+    height: 50rem;
+    position: absolute;
+    overflow: hidden;
+}
+
+.nav .navbg img {
+    width: 100%;
+}
+
+.nav .innernav {
+    padding: 3.125rem 6.25rem 0rem 6.25rem;
+    font-weight: 600;
+    position: relative;
+}
+
+.nav .innernav .navitem ul li a {
+    margin-right: 3.125rem;
+}
+
+.nav .innernav .navicon ul li a {
+    margin-right: 1.5625rem;
+}
+
+.nav .innernav .navicon ul li a button {
+    width: 11.3125rem;
+    height: 3.125rem;
+    border-radius: 0.625rem;
+    font-weight: 600;
+}
+
+.nav .innernav .navmenu img {
+    height: 2.5rem;
+}
+
+@media screen and (max-width: 1100px) {
+
+    .nav .innernav ul {
+        font-size: 0.75rem;
+    }
+
+    .nav .innernav .navicon ul li a img {
+        height: 0.9375rem;
+        width: 0.9375rem;
+    }
+
+    .nav .innernav .navitem ul li a {
+        margin-right: 2rem;
+    }
+
+    .nav .innernav .brand {
+        margin-right: 1.5625rem;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .nav .innernav {
+        justify-content: space-between;
+        padding: 3.125rem 3.25rem 0rem 3.25rem;
+    }
+
+    .nav .innernav .navmenu {
+        display: flex;
+    }
+
+    .nav .innernav .navitem {
+        display: none;
+    }
+
+    .nav .innernav .navicon {
+        display: none;
+    }
+}
+
+
+
+/* footer custom css customization */
+
+.footer {
+    height: 24.75rem;
+    width: 100%;
+    font-weight: 400;
+}
+
+.footer div {
+    margin-top: 1.875rem;
+}
+
+
+.footer .footercontent span {
+    font-weight: 400;
+    letter-spacing: -0.014375rem;
+}
+
+.footer div ul {
+    flex-wrap: wrap;
+}
+
+.footer div ul li a {
+    margin: 0px 1.875rem;
+}
+
+.footer .footericon img {
+    margin: 0px 1.5625rem;
+}
+
+
+
+
+
+/* ///////navbar main start from here/////// */
+
+.navbgcontent {
+    height: 43.5rem;
+    width: 100%;
+    position: relative;
+    font-weight: 400;
+}
+
+.navbgcontent .innercontent {
+    height: 100%;
+    width: 100%;
+    padding: 3.125rem 6.25rem 0rem 6.25rem;
+}
+
+
+.navbgcontent .innercontent .leftcontent {
+
+    .lf-location {
+        width: auto;
+        display: flex;
+        align-items: center;
+        margin-bottom: 1.5625rem;
+    }
+
+    .lf-location span {
+        margin-top: 0.3125rem;
+    }
+
+    .lf-content {
+        margin-bottom: 1.5625rem;
+    }
+
+    .lf-content h1 {
+        margin-bottom: 1.5625rem;
+    }
+
+    .lf-input {
+        margin-bottom: 1.5625rem;
+    }
+
+    .lf-input input {
+        width: 30rem;
+        height: 3.125rem;
+        border-radius: 2.5rem;
+        border: 1px solid var(--brurcolor4);
+        background: transparent;
+        padding-left: 3.125rem;
+        font-weight: 500;
+        position: absolute;
+    }
+
+    .lf-input .search {
+        position: relative;
+        border-radius: 50%;
+        height: 2.5rem;
+        width: 2.5rem;
+        margin-left: 26.875rem;
+        cursor: pointer;
+    }
+
+    .lf-input .search img {
+        height: 1.5rem;
+        width: 1.5rem;
+    }
+
+    .userreview .user {
+        margin-top: 0.3125rem;
+    }
+
+    .userreview .user span {
+        margin-right: -0.625rem;
+    }
+
+    .userreview .review {
+        margin-left: 1.875rem;
+    }
+
+    .userreview .review p {
+        font-weight: 600;
+    }
+
+    .userreview .review span {
+        font-weight: 400;
+    }
+
+}
+
+.navbgcontent .innercontent .rightcontent {
+    margin-top: -9.375rem;
+}
+
+.navbgcontent .innercontent .rightcontent .burgerbg {
+    position: absolute;
+    margin-top: -3.125rem;
+}
+
+@media screen and (max-width: 1465px) {
+    .navbgcontent .innercontent .rightcontent {
+        margin-top: -3.125rem;
+        margin-left: 6.25rem;
+    }
+}
+
+@media screen and (max-width: 1326px) {
+    .nav .navbg {
+        width: 100%;
+        height: 40rem;
+        position: absolute;
+        overflow: hidden;
+    }
+
+    .navbgcontent .innercontent .rightcontent {
+        margin-top: 3.125rem;
+        margin-left: 6.25rem;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burgerbg img {
+        height: 450px;
+        width: 450px;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burger img {
+        height: 400px;
+        width: 400px;
+    }
+
+    .navbgcontent {
+        height: 33rem;
+        width: 100%;
+    }
+
+    .navbgcontent .innercontent {
+        height: 100%;
+        width: 100%;
+        padding: 0rem 6.25rem 0rem 6.25rem;
+    }
+
+    /* left content media query for customized */
+
+    .navbgcontent .innercontent .leftcontent {
+
+        .lf-content h1 {
+            font-size: var(--40px);
+        }
+
+        .lf-content p {
+            font-size: var(--15px);
+            color: var(--third);
+        }
+
+        .lf-input {
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+        }
+
+        .lf-input input {
+            width: 20rem;
+            height: 40px;
+            font-size: 15px;
+        }
+
+        .lf-input .search {
+            height: 30px;
+            width: 30px;
+            margin-left: 280px;
+        }
+
+        .lf-input .search img {
+            height: 17px;
+            width: 17px;
+        }
+
+        .userreview .user span img {
+            height: 27px;
+            width: 27px;
+        }
+
+        .userreview .review {
+            margin-left: 20px;
+        }
+
+        .userreview .review p {
+            font-size: 16px;
+        }
+
+        .userreview .review span {
+            font-size: 10px;
+        }
+    }
+
+}
+
+@media screen and (max-width: 956px) {
+
+    .navbgcontent .innercontent .rightcontent .burgerbg img {
+        height: 300px;
+        width: 300px;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burger img {
+        height: 250px;
+        width: 250px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+
+    .navbgcontent .innercontent {
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.125rem 3.25rem 0rem 3.25rem;
+    }
+
+    .navbgcontent .innercontent .leftcontent {
+        .lf-content h1 {
+            font-size: 30px;
+        }
+
+        .lf-content p {
+            font-size: 10px;
+        }
+
+        .lf-input input {
+            width: 15rem;
+            height: 25px;
+            font-size: 12px;
+        }
+
+        .lf-input .search {
+            height: 20px;
+            width: 20px;
+            margin-left: 215px;
+        }
+
+        .lf-input .search img {
+            height: 13px;
+            width: 13px;
+        }
+
+        .userreview .user span img {
+            height: 27px;
+            width: 27px;
+        }
+
+        .userreview .review {
+            margin-left: 20px;
+        }
+
+        .userreview .review p {
+            font-size: 16px;
+        }
+
+        .userreview .review span {
+            font-size: 10px;
+        }
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .nav .navbg {
+        width: 100%;
+        height: 35rem;
+        position: absolute;
+        overflow: hidden;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burgerbg img {
+        height: 200px;
+        width: 200px;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burger img {
+        height: 150px;
+        width: 150px;
+    }
+
+
+    .navbgcontent .innercontent .leftcontent {
+        .lf-location img {
+            height: 17px;
+            width: 17px;
+        }
+
+        .lf-location {
+            font-size: 12px;
+        }
+
+        .lf-content h1 {
+            font-size: 25px;
+        }
+
+        .lf-content p {
+            font-size: 8px;
+        }
+
+        .lf-input input {
+            width: 12rem;
+            height: 22px;
+            font-size: 8px;
+        }
+
+        .lf-input .search {
+            height: 14px;
+            width: 14px;
+            margin-left: 172px;
+        }
+
+        .lf-input .search img {
+            height: 8px;
+            width: 8px;
+        }
+
+        .userreview .user span img {
+            height: 20px;
+            width: 20px;
+        }
+
+        .userreview .review {
+            margin-left: 15px;
+        }
+
+        .userreview .review p {
+            font-size: 12px;
+        }
+
+        .userreview .review span {
+            font-size: 8px;
+        }
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .nav {
+        width: 100%;
+        height: 30rem;
+    }
+
+
+    .nav .navbg {
+        width: 100%;
+        height: 30rem;
+    }
+
+    .navbgcontent .innercontent {
+        margin-top: -85px;
+    }
+
+    .navbgcontent .innercontent .leftcontent {
+        width: 100%;
+
+        .lf-location img {
+            height: 13px;
+            width: 13px;
+        }
+
+        .lf-location {
+            font-size: 9px;
+        }
+
+        .lf-content {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+
+        .lf-content h1 {
+            font-size: 15px;
+        }
+
+        .lf-content p {
+            font-size: 7px;
+        }
+
+        .lf-input input {
+            width: 5rem;
+            height: 20px;
+            font-size: 7px;
+            padding-left: 0.5rem;
+        }
+
+        .lf-input .search {
+            height: 14px;
+            width: 14px;
+            margin-left: 82px;
+        }
+
+        .lf-input .search img {
+            height: 8px;
+            width: 8px;
+        }
+
+        .userreview .user span img {
+            height: 20px;
+            width: 20px;
+        }
+
+        .userreview .review {
+            margin-left: 15px;
+        }
+
+        .userreview .review p {
+            font-size: 12px;
+        }
+
+        .userreview .review span {
+            font-size: 8px;
+        }
+    }
+}
+
+@media screen and (max-width: 410px) {
+    .navbgcontent .innercontent .rightcontent {
+        margin-left: 40px;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burgerbg img {
+        height: 125px;
+        width: 125px;
+    }
+
+    .navbgcontent .innercontent .rightcontent .burger img {
+        height: 75px;
+        width: 75px;
+    }
+
+}
+
+/*serve card custom code css  */
+
+.serve {
+    background-color: #F1C93B0D;
+    line-height: 100%;
+    padding: 3.75rem 0px;
+    position: relative;
+}
+
+.serve .serve-content span {
+    font-weight: 500;
+    margin-bottom: 1.5625rem;
+}
+
+.serve .serve-content h2 {
+    font-weight: 700;
+    margin-bottom: 1.5625rem;
+}
+
+.serve .serve-content p {
+    font-weight: 400;
+    line-height: 1.75rem;
+    width: 58%;
+}
+
+.serve .serve-card {
+    margin-top: 1.5625rem;
+}
+
+.serve .serve-card .card-item-img {
+    height: 13.75rem;
+}
+
+.serve .serve-card div .card-item-content {
+    margin-top: 1.5625rem;
+}
+
+.serve .serve-card div .card-item-content h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+}
+
+.serve .serve-card div .card-item-content p {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 950px) {
+
+    .serve .serve-card {
+        flex-direction: column;
+    }
+
+    .serve .serve-content h2 {
+        font-size: 30px;
+        text-align: center;
+        line-height: 25px;
+    }
+
+    .serve .serve-content p {
+        display: none;
+    }
+}
+
+
+
+/* download mobile app section css */
+
+.download-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 0px 60px;
+    align-items: center;
+    height: 600px;
+    font-family: var(--Robotoflex);
+}
+
+.download-section .mobileshow {
+    display: flex;
+}
+
+.download-section .mobileshow .mobilecircle .mcs {
+    position: absolute;
+    margin-left: 120px;
+    margin-top: 90px;
+
+}
+
+.download-section .mobileshow .iphone {
+    position: absolute;
+    margin-left: 70px;
+    margin-top: -30px;
+}
+
+.download-section .downloadbutton {
+    h3 {
+        font-size: 40px;
+        font-weight: 700;
+        margin-bottom: 25px;
+    }
+
+    p {
+        font-size: 18px;
+        font-weight: 400;
+        width: 80%;
+        margin-bottom: 85px;
+    }
+
+    .appbutton img {
+        cursor: pointer;
+        width: 206px;
+        height: 58px;
+        margin-right: 50px;
+    }
+
+}
+
+@media screen and (max-width: 950px) {
+    .download-section {
+        display: none;
+    }
+}
+
+
+/* slider custom css */
+
+.slider {
+    height: auto;
+    width: 100%;
+    font-family: var(--Robotoflex);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 70px 0px;
+}
+
+
+.slider .slider-menu {
+    text-align: center;
+    width: 40%;
+
+    h3 {
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    p {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 28px;
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+}
+
+.slider-menu-items {
+    font-family: var(--Inter);
+    margin-bottom: 100px;
+
+    ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    ul li {
+        width: 169.01089477539062px;
+        height: 52px;
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        align-items: center;
+        cursor: pointer;
+    }
+
+    ul li img {
+        width: 22px;
+        height: 19px;
+        margin-right: 5px;
+    }
+
+    .bg-pizza {
+        border-radius: 26px;
+        color: white;
+        background-color: var(--bgprimary);
+    }
+}
+
+.slider-pizza {
+    font-family: var(--Inter);
+    display: flex;
+
+    div {
+        margin: 0px 35px;
+    }
+
+    div img {
+        height: 219px;
+        width: 219px;
+    }
+
+    div h4 {
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 28px;
+    }
+
+    div p {
+        font-size: 12px;
+        font-weight: 400;
+        width: 235px;
+        margin-top: 20px;
+    }
+
+    div button {
+        width: 96px;
+        margin-top: 20px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 22px;
+        color: white;
+        height: 36px;
+        border-radius: 18px;
+        background-color: var(--bgprimary);
+    }
+}
+
+@media screen and (max-width: 1223px) {
+    .slider-pizza {
+        flex-direction: column;
+    }
+}
